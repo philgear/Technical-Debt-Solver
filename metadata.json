@@ -1,0 +1,8 @@
+{
+  "name": "Zen Debt Solver",
+  "description": "A Zen Architect inspired technical debt analyzer and clarity engine.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
